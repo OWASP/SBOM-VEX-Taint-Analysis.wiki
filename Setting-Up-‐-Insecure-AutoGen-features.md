@@ -3,6 +3,8 @@
 This project explores agent-based analysis of Software Bill of Materials (SBOM), generation of Vulnerability Exploitability eXchange (VEX), and security/taint analysis using LLM-driven workflows.
 
 ---
+<img alt="Screenshot 2026-05-03 at 22 17 04" src="https://github.com/user-attachments/assets/ff8698b3-ebf2-482d-bb10-81720b387bbe" />
+
 
 ## AutoGen Overview
 
