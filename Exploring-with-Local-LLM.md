@@ -4,6 +4,8 @@ The VexGen Agent JSON provides a simple agent capable of processing SBOM files a
 
 As this project is currently a Proof of Concept (PoC), one of the primary objectives is to **replace reliance on commercial LLM providers with locally hosted models**.
 
+<img width="1398" height="675" alt="Screenshot 2026-05-03 at 23 23 24" src="https://github.com/user-attachments/assets/79c8017f-85a6-42fd-9278-a984f0e4bc5c" />
+
 ---
 
 ## Motivation
