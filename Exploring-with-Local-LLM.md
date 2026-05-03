@@ -30,11 +30,15 @@ AutoGen can be configured to use a local model by connecting to an **OpenAI-comp
 Example configuration:
 
 ```json
-"model_client": {
-  "provider": "autogen_ext.models.openai.OpenAIChatCompletionClient",
-  "config": {
-    "model": "llama3",
-    "base_url": "http://localhost:11434/v1",
-    "api_key": "local"
-  }
-}
+ "model": "deepseek-r1:8b",
+ "base_url": "http://localhost:11434/v1",
+  "api_key": "local",
+   "model_info": {
+   "vision": false,
+   "function_calling": false,
+    "json_output": false,
+     "structured_output": false,
+     "family": "unknown"
+     },
+              "temperature": 0.1,
+              "max_tokens": 300
