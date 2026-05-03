@@ -9,6 +9,8 @@ As this project is currently a Proof of Concept (PoC), one of the primary object
 ## Motivation
 
 Using a local LLM provides several advantages:
+<img width="2463" height="1221" alt="Screenshot 2026-05-03 at 23 13 18" src="https://github.com/user-attachments/assets/e97df928-2ae5-4a06-b08e-06ed8a903aa3" />
+
 
 - **Data sovereignty**: SBOM data remains local and is not sent to external APIs
 - **Security**: Reduces risk of exposing sensitive supply chain information
