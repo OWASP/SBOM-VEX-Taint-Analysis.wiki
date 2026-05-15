@@ -1,6 +1,8 @@
 <html><head></head><body><h1>Benchmark Methodology &amp; First Findings</h1>
 <h2>What We Are Building</h2>
 <p>A publicly available, expert-validated VEX ground truth database — the first of its kind. Each record pairs an open source project + CVE with a human-verified VEX verdict and a full reasoning chain showing how that verdict was reached.</p>
+check:
+https://github.com/OWASP/SBOM-VEX-Taint-Analysis/tree/main/human-vex
 <p>This database serves two purposes:</p>
 <ul>
 <li>Evaluating the accuracy of automated VEX generation pipelines</li>
