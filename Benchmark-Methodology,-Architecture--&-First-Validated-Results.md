@@ -1,4 +1,3 @@
-<html><head></head><body><h1>Benchmark Methodology, Architecture &amp; First Validated Results</h1>
 <h2>What We Are Building</h2>
 <p>A publicly available, expert-validated VEX ground truth database — the first of its kind. Each record pairs an open source project + CVE with a human-verified VEX verdict and a full reasoning chain showing how that verdict was reached.</p>
 <p>This database serves two purposes:</p>
