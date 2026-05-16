@@ -9,7 +9,7 @@
 <h2>Agent Architecture</h2>
 <p>The pipeline uses a single <code>DependencyReachabilityAgent</code> built in AutoGen Studio, backed by one compound tool that runs all analysis steps deterministically in sequence.</p>
 
-<img width="1501" height="900" alt="Screenshot 2026-05-16 at 13 40 52" src="https://github.com/user-attachments/assets/a22c5ebe-0fb7-4a3a-852f-4a008c791c45" />
+<img width="1301" height="900" alt="Screenshot 2026-05-16 at 13 40 52" src="https://github.com/user-attachments/assets/a22c5ebe-0fb7-4a3a-852f-4a008c791c45" />
 
 
 <pre><code>User input (component_purl, repo, search_terms, cvss_score)
